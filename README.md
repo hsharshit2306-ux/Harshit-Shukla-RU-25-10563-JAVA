@@ -1,4 +1,4 @@
-# G.Jyotsna-10505_JAVA
+# Harshit-shukla-RU-25-10563-JAVA
 This is my Java assignments works based on if else and for loop conditions
 
 
